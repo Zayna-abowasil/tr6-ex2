@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>Student Details</title>
+  <script type="module" src="./scripts/index.js"></script>
+  <style>
+    body { font-family: system-ui, Arial; max-width: 800px; margin: 40px auto; }
+    .card { border: 1px solid #ddd; padding: 18px; border-radius: 10px; }
+    .row { display: grid; grid-template-columns: 180px 1fr; gap: 10px; margin: 8px 0; }
+    .title { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>פרטי סטודנט</h1>
+
+  <section class="card">
+    <div class="row"><div class="title">ת״ז:</div><div id="sId"></div></div>
+    <div class="row"><div class="title">שם:</div><div id="sName"></div></div>
+    <div class="row"><div class="title">ציון C#:</div><div id="sCsharp"></div></div>
+    <div class="row"><div class="title">ציון HTML:</div><div id="sHtml"></div></div>
+    <div class="row"><div class="title">ציון מתמטיקה:</div><div id="sMath"></div></div>
+    <hr />
+    <div class="row"><div class="title">ממוצע ציונים:</div><div id="sAvg"></div></div>
+    <div class="row"><div class="title">מקצועות מעל 80:</div><div id="sAbove80"></div></div>
+  </section>
+</body>
+</html>

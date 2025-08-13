@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login</title>
+  <script type="module" src="./scripts/index.js"></script>
+  <style>
+    body { font-family: system-ui, Arial; max-width: 600px; margin: 40px auto; }
+    form { display: grid; gap: 12px; }
+    label { display: block; margin-bottom: 4px; }
+    input { padding: 8px; }
+    button { padding: 10px 14px; }
+  </style>
+</head>
+<body>
+  <h1>התחברות סטודנט</h1>
+
+  <form id="loginForm">
+    <div>
+      <label for="id">ת״ז</label>
+      <input id="id" type="text" required />
+    </div>
+    <div>
+      <label for="password">סיסמה</label>
+      <input id="password" type="password" required />
+    </div>
+    <button type="submit">התחבר</button>
+  </form>
+</body>
+</html>
